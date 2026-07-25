@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSSFontFace · UAF</title>
+  <!-- separate CSS file: style.css -->
+  <link rel="stylesheet" href="includes/style.css">
+</head>
+<body>
+  <div class="glass-panel">
+    <!-- header -->
+    <div class="header-flex">
+      <h1>
+        ⚡ CSSFontFace
+        <small>UAF</small>
+      </h1>
+      <span id="UA">Running on: </span>
+    </div>
+
+    <hr>
+
+    <!-- control bar -->
+    <!-- <div class="control-bar">
+      <div class="radio-group" id="kernel-options">
+        <label>
+          <input type="radio" name="kernel" value="netctrl" id="netctrl-exploit">
+          NetCtrl
+        </label>
+        <label>
+          <input type="radio" name="kernel" value="lapse" id="lapse-exploit" checked>
+          Lapse
+        </label>
+      </div>
+
+      <div class="action-group">
+        <button class="btn-primary" id="jeilbrek">Jeilbrek</button>
+        <div class="auto-toggle">
+          <span id="autoJbLabel">Auto Jailbreak</span>
+          <input type="checkbox" id="autoJbInput">
+        </div>
+      </div>
+    </div> -->
+
+    <!-- main layout: media + console -->
+    <div class="main-grid">
+      <div class="media-box">
+        <img src="includes/cat.jpg">
+      </div>
+      <!-- i removed (Ready. Awaiting execution...) -->
+      <pre id="console"></pre>
+    </div>
+  </div>
+
+  <!-- separate JS files -->
+  <script src="src/main.js"></script>
+  <script src="includes/script.js"></script>
+</body>
+</html>
